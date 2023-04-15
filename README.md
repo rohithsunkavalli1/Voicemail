@@ -81,9 +81,7 @@ You can expand this project by:
 * Make sure Flask is installed: `pip install flask`
 * Ensure Python version is 3.6 or above
 * Port `5000` should be free on your system
-
 ## Acknowledgments
-
 * [Flask](https://flask.palletsprojects.com/) – Lightweight web framework for Python
 * Python community for tutorials and guides
 
